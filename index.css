@@ -1,0 +1,86 @@
+/* this is always use in the every css file */
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 20px;
+   
+}
+
+.nav {
+    display: inline;
+ 
+}
+
+.nav-list {
+    color: red;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.project-list {
+    color: black;
+    font-weight: normal;
+
+}
+
+p {
+    text-align: justify;
+}
+
+.footer {
+    text-align: center;
+    font-size: 14px;
+    color: black;
+}
+
+main {
+    margin: 20px;
+}
+
+
+.projects {
+    margin: 20px;
+}
+
+
+
+.footer-section {
+    margin-top: 25rem;
+
+}
+
+.video {
+    display: block;
+    margin: 20px;
+}
+
+.box {
+    border: 1px dashed black;
+    width: 200px;
+    height: 100px;
+}
+
+.insidebox {
+    padding: 10px;
+
+    /* text-align: center; */
+}
+
+h2 {
+    display: inline;
+}
+
+.boxes{
+    display: flex;
+   
+}
